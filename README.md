@@ -377,52 +377,6 @@ This project demonstrates:
 
 ---
 
-## 🆚 Comparison: Static vs PHP Version
-
-| Feature | Static | PHP |
-|---------|--------|-----|
-| **Setup Time** | 5 sec | 15 min |
-| **Server Needed** | No | Yes |
-| **Database** | No | MySQL |
-| **Deployment** | Anywhere | Web Host |
-| **Data Sync** | Browser Only | Across Devices |
-| **Offline** | Yes | No |
-| **Scalability** | Good | Better |
-| **Security** | Good | Better |
-
----
-
-## 📞 TROUBLESHOOTING
-
-### **Login not working?**
-- Clear localStorage: Open DevTools → Application → Clear All
-- Check console for errors: Press F12
-
-### **Questions not showing?**
-- Refresh page
-- Check browser console
-- Clear cache: Ctrl+Shift+Delete
-
-### **Timer not counting down?**
-- JavaScript must be enabled
-- Check browser console
-- Try different browser
-
-### **Data not saving?**
-- Check if localStorage is enabled
-- Browser storage limit not exceeded
-- Check browser console for errors
-
-### **Leaderboard empty?**
-- Take at least one quiz first
-- Attempts are stored in localStorage
-- Different browser = different data
-
----
-
-## 📄 LICENSE
-
-Free to use, modify, and distribute!
 
 ---
 
@@ -432,9 +386,7 @@ Free to use, modify, and distribute!
 2. **Open** - Double-click index.html
 3. **Login** - Use credentials below
 4. **Play** - Start taking quizzes!
-5. **Share** - Deploy online and share link
 
----
 
 ## 🔐 DEFAULT CREDENTIALS
 
